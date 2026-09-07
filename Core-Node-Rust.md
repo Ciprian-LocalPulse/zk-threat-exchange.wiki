@@ -107,7 +107,7 @@ Un pool în memorie, deduplicat, de commitment-uri de amenințări verificate. F
 ```mermaid
 stateDiagram-v2
     [*] --> Primit: ingest(commitment, proof)
-    Primit --> Verificare: zkp::verify(commitment, proof)
+    Primit --> Verificare: verify(commitment, proof)
     Verificare --> Respins: invalid
     Verificare --> NouInSistem: valid + necunoscut
     Verificare --> Corroborat: valid + deja cunoscut
